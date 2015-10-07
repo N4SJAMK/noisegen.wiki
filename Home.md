@@ -4,17 +4,15 @@ This page is made for documentation on noise generator tool.
 
 ## About
 - [About technologies](about-technologies)
-- https://github.com/N4SJAMK/noisegen/wiki/about-architecture
-
-## Objectives
-- https://github.com/N4SJAMK/noisegen/wiki/objectives
+- [About architecture](about-architecture)
+- [Objectives](objectives)
 
 ## Deployment
-- https://github.com/N4SJAMK/noisegen/wiki/openvpn
-- https://github.com/N4SJAMK/noisegen/wiki/netem
+- [OpenVPN](openvpn)
+- [Netem](netem)
 
 ## Background
-- https://github.com/N4SJAMK/noisegen/wiki/original-implementation
+- [Original implementation](original-implementation)
 
 ## Lists
-- https://github.com/N4SJAMK/noisegen/wiki/current-issues
+- [Current issues](current-issues)
