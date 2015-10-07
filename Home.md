@@ -10,8 +10,8 @@ This page is made for documentation on noise generator tool.
 - https://github.com/N4SJAMK/noisegen/wiki/objectives
 
 ## Deployment
-https://github.com/N4SJAMK/noisegen/wiki/openvpn
-https://github.com/N4SJAMK/noisegen/wiki/netem
+- https://github.com/N4SJAMK/noisegen/wiki/openvpn
+- https://github.com/N4SJAMK/noisegen/wiki/netem
 
 ## Background
 - https://github.com/N4SJAMK/noisegen/wiki/original-implementation
