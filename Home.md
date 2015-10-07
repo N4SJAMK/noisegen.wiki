@@ -12,7 +12,7 @@ This page is made for documentation on noise generator tool.
 - [Netem](netem)
 
 ## Background
-- [Original implementation](original-implementation)
+- [Original implementation](https://github.com/N4SJAMK/contriboard-noise-tester)
 
 ## Lists
 - [Current issues](current-issues)
