@@ -1,4 +1,4 @@
-# OpenVPN configuration
+# How to configure
 
 First let's create two virtual machines, one as a server running OpenVPN (and later Netem tool), and a client with OpenVPN client for testing the connection. In this case virtual machines were equipped with 64-bit Ubuntu 15.04 Desktop operating system. The Virtualbox version used in this installation was 5.06 and compatible extension pack was installed along with it. After installing the OS it helps quite a bit to enable proprietary Virtualbox graphics drivers via Software & Updates tool. 
 
