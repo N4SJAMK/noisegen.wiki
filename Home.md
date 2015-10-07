@@ -3,7 +3,7 @@
 This page is made for documentation on noise generator tool.
 
 ## About
-- https://github.com/N4SJAMK/noisegen/wiki/about-technologies
+- [About technologies](about-technologies)
 - https://github.com/N4SJAMK/noisegen/wiki/about-architecture
 
 ## Objectives
