@@ -9,6 +9,7 @@ This page is made for documentation on noise generator tool.
 
 ## Deployment
 - [OpenVPN](openvpn)
+- [PPTP](pptp)
 - [Netem](netem)
 
 ## Background
